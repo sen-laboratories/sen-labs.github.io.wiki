@@ -12,17 +12,17 @@ Tasks that are currently in progress are written _in italics_.
 
 essential before release
 
-relations:
+* relations:
 - [ ] _Add New Relations via UI (Tracker integration)_
 - [ ] delete relations via drag&drop from relation view
 - [ ] add relation view for self references
 - [ ] implement drag&drop for relation shortcuts
-ontologies:
+* ontologies:
 - [ ] implement a consistent default set of file types for entities and relations with their properties
-release:
+* release:
 - [ ] proper packaging of SEN, its modules/plugins and the default ontology (file type set)
 - [ ] prepare a VM image with a recent stable Haiku nightly (we need quite some fixes from after beta5 was released)
-testing:
+* testing:
 - [ ] fix show stoppers/crashes
 - [ ] test on a fresh VM
 
