@@ -22,7 +22,7 @@ essential before release
 - [ ] implement a consistent default set of file types for entities and relations with their properties
 
 * meta:
-- Context and Classification (simple linking and UI)
+- [ ] Context and Classification (simple linking and UI)
 
 * release:
 - [ ] proper packaging of SEN, its modules/plugins and the default ontologies (file type set)
@@ -37,7 +37,9 @@ essential before release
 - [ ] getting started guide
 - [ ] intro video
 
-## Later / Nice to Have
+## Later
 
 - [ ] UI support for "add to index" in FileTypes
 - [ ] research ontology and plugins (paper metadata extraction, lookup and enrichment)
+- [ ] inference
+- [ ] remote relations with sync daemon (inotify watch + notfy.sh API)
