@@ -17,11 +17,17 @@ essential before release
 - [ ] delete relations via drag&drop from relation view
 - [ ] add relation view for self references
 - [ ] implement drag&drop for relation shortcuts
+
 * ontologies:
 - [ ] implement a consistent default set of file types for entities and relations with their properties
+
+* meta:
+- Context and Classification (simple linking and UI)
+
 * release:
-- [ ] proper packaging of SEN, its modules/plugins and the default ontology (file type set)
+- [ ] proper packaging of SEN, its modules/plugins and the default ontologies (file type set)
 - [ ] prepare a VM image with a recent stable Haiku nightly (we need quite some fixes from after beta5 was released)
+
 * testing:
 - [ ] fix show stoppers/crashes
 - [ ] test on a fresh VM
@@ -34,4 +40,4 @@ essential before release
 ## Later / Nice to Have
 
 - [ ] UI support for "add to index" in FileTypes
-- [ ] research ontology (paper metadata extraction, lookup and enrichment)
+- [ ] research ontology and plugins (paper metadata extraction, lookup and enrichment)
