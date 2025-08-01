@@ -12,34 +12,36 @@ Tasks that are currently in progress are written _in italics_.
 
 essential before release
 
-* relations:
-- [ ] _Add New Relations via UI (Tracker integration)_
-- [ ] delete relations via drag&drop from relation view
-- [ ] add relation view for self references
-- [ ] implement drag&drop for relation shortcuts
+* Relations:
+- [X] _Add New Related Entity_ via UI (TrackerTemplates integration)
+- [ ] relation view for relations and self references
+  - [ ] add and delete relations via drag&drop from relation view
+  - [ ] implement drag&drop for relation shortcuts
 
-* ontologies:
+* Ontologies:
 - [ ] implement a consistent default set of file types for entities and relations with their properties
 
-* meta:
-- [ ] Context and Classification (simple linking and UI)
+* Meta:
+- [X] Context and Classification (simple linking and UI)
 
-* release:
-- [ ] proper packaging of SEN, its modules/plugins and the default ontologies (file type set)
+* Release:
+- [ ] getting started guide
+- [ ] extend this Wiki for a quick intro (extend on a constant basis)
 - [ ] prepare a VM image with a recent stable Haiku nightly (we need quite some fixes from after beta5 was released)
+- [ ] -> _moved to TechPreview2_ proper packaging of SEN, its modules/plugins and the default ontologies (file type set)
 
-* testing:
-- [ ] fix show stoppers/crashes
+* Logging and Testing:
+- [X] fix show stoppers/crashes
+- [ ] add proper logging and remove file names so logs can be sent in for inspection
 - [ ] test on a fresh VM
 
 ## Should Have
 
-- [ ] getting started guide
 - [ ] intro video
 
 ## Later
 
 - [ ] UI support for "add to index" in FileTypes
-- [ ] research ontology and plugins (paper metadata extraction, lookup and enrichment)
-- [ ] inference
+- [ ] research ontology and plugins (paper metadata extraction via DOI and other primary metadata, lookup paper metadata and enrichment, search for *full* paper using UnpublishDb)
+- [ ] inference - core done, needs integration
 - [ ] remote relations with sync daemon (inotify watch + notfy.sh API)
