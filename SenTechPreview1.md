@@ -28,7 +28,6 @@ essential before release
 - [ ] getting started guide
 - [ ] extend this Wiki for a quick intro (extend on a constant basis)
 - [ ] prepare a VM image with a recent stable Haiku nightly (we need quite some fixes from after beta5 was released)
-- [ ] -> _moved to TechPreview2_ proper packaging of SEN, its modules/plugins and the default ontologies (file type set)
 
 ### Logging and Testing
 - [X] fix show stoppers/crashes
@@ -41,6 +40,8 @@ essential before release
 - release notes and blog
 
 ## Later (in an upcoming TechPreview)
+in roughly priority order:
+- [ ] proper packaging of SEN (HPKG), its modules/plugins and the default ontologies (file type set)
 - [ ] UI support for "add to index" in FileTypes
 - [ ] research ontology and plugins (paper metadata extraction via DOI and other primary metadata, lookup paper metadata and enrichment, search for *full* paper using UnpublishDb)
 - [ ] Recipe use case
