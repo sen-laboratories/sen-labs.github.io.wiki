@@ -1,1 +1,1 @@
-(c) 2003-2025 Gregor B. Rosenauer, SEN Labs
+_Semantic Extensions Native - Wiki documentation, collaboration welcome_
